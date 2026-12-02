@@ -564,6 +564,18 @@ export const educationItems = [
 
 export const certifications: Certification[] = [
   {
+    title: "Foundations of Prompt Engineering",
+    issuer: "AWS Training & Certification",
+    platform: "AWS Skill Builder",
+    course: "Foundations of Prompt Engineering",
+    completedOn: "Dec 2, 2026",
+    summary:
+      "Completing this AWS course took sustained effort and sharpened how I structure and refine prompts for foundation models. I studied how to use context and constraints to guide model responses, recognize bias, and reduce the risk of misuse in generative AI applications.",
+    image: publicAsset("/certificates/aws-foundations-of-prompt-engineering.png"),
+    pdfUrl: publicAsset("/certificates/aws-foundations-of-prompt-engineering.pdf"),
+    courseUrl: "https://skillbuilder.aws/learn/VF6H4SZ1BU/foundations-of-prompt-engineering/7U8XFUVXDT",
+  },
+  {
     title: "Amazon Aurora MySQL and Amazon RDS MySQL",
     issuer: "AWS Training & Certification",
     platform: "AWS Skill Builder",

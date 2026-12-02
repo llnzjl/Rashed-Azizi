@@ -1,5 +1,6 @@
 {
   "Completed AWS training in managing MySQL databases with Amazon Aurora and Amazon RDS.": "د Amazon Aurora او Amazon RDS په کارولو سره یې د MySQL ډیټابیسونو د مدیریت لپاره د AWS روزنه بشپړه کړه.",
+  "Completing this AWS course took sustained effort and sharpened how I structure and refine prompts for foundation models. I studied how to use context and constraints to guide model responses, recognize bias, and reduce the risk of misuse in generative AI applications.": "د AWS د دې کورس بشپړولو پرله‌پسې هڅې وغوښتې او د بنسټیزو ماډلونو لپاره یې د پرامپټونو په جوړښت او سمون کې زما مهارت پیاوړی کړ. ومې زده کړل چې څنګه د شالید او محدودیتونو په ټاکلو د ماډل ځوابونه رهبري کړم، تعصب وپېژنم او د تولیدي مصنوعي ځیرکتیا په غوښتنلیکونو کې د ناوړه کارونې خطر کم کړم.",
   "1 min read": "د لوستلو وخت: یوه دقیقه",
   "37° N · SOUTH KOREA": "37° N · جنوبي کوریا",
   "A C-based administration project for organizing student records and academic workflows through a clear command-line experience.": "په C ژبه جوړه شوې پروژه ده چې د کمانډ لاین له لارې د زده‌کوونکو ریکارډونه او درسي چارې تنظیموي.",
@@ -118,6 +119,7 @@
   "DEVELOPER & LIFELONG LEARNER": "پراختیا ورکوونکی او د ټول عمر زده کوونکی",
   "DRIVEN BY CURIOSITY": "د تجسس په واسطه پرمخ وړل",
   "DateFlow": "DateFlow",
+  "Dec 2, 2026": "د ۲۰۲۶ کال د ډسمبر ۲مه",
   "Details": "جزیات",
   "Details about {0}": "د {0} په اړه توضیحات",
   "Developer & Creative Thinker": "پرمخ وړونکی او تخلیقی فکر کوونکی",
@@ -146,6 +148,7 @@
   "Footer navigation": "د پاڼې لاندینۍ غورنۍ",
   "Formal study, hands-on learning, and the milestones along the way.": "رسمي مطالعه، په لاس کې زده کړه، او د لارې په اوږدو کې مرحلې.",
   "Foundational Education": "بنسټیزه زده کړه",
+  "Foundations of Prompt Engineering": "د پرامپټ انجینرۍ بنسټونه",
   "From a hackathon podium to new ways of working with AI.": "د هکاتون له جایزې نیولې تر مصنوعي ځیرکتیا سره د کار تر نوو لارو پورې.",
   "From fundamentals to real projects": "له بنسټونو څخه تر عملي پروژو پورې",
   "Frontend": "فرنټ‌اېنډ",

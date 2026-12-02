@@ -1,7 +1,8 @@
-Certificate images for the portfolio live in this folder.
+Certificate previews and original PDFs for the portfolio live in this folder.
 
 Current files:
 
+- [AWS Foundations of Prompt Engineering](aws-foundations-of-prompt-engineering.pdf) · Dec 2, 2026 · [Preview](aws-foundations-of-prompt-engineering.png)
 - chungbuk-hackathon-completion.jpg
 - chungbuk-hackathon-second-place.jpg
 - claude-code-in-action.png

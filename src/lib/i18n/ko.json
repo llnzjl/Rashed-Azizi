@@ -1,5 +1,6 @@
 {
   "Completed AWS training in managing MySQL databases with Amazon Aurora and Amazon RDS.": "Amazon Aurora와 Amazon RDS에서 MySQL 데이터베이스를 관리하는 AWS 교육을 이수했습니다.",
+  "Completing this AWS course took sustained effort and sharpened how I structure and refine prompts for foundation models. I studied how to use context and constraints to guide model responses, recognize bias, and reduce the risk of misuse in generative AI applications.": "이 AWS 과정을 마치기까지 꾸준히 노력했고, 그 과정에서 파운데이션 모델에 사용할 프롬프트를 설계하고 다듬는 역량을 키웠습니다. 맥락과 제약 조건을 명시해 모델의 응답을 유도하는 방법과 생성형 AI 애플리케이션의 편향을 파악하고 오용 위험을 줄이는 방법을 배웠습니다.",
   "1 min read": "읽는 데 1분",
   "37° N · SOUTH KOREA": "북위 37° · 한국",
   "A C-based administration project for organizing student records and academic workflows through a clear command-line experience.": "간결한 명령줄 인터페이스로 학생 기록과 학사 업무를 관리하는 C 프로젝트입니다.",
@@ -118,6 +119,7 @@
   "DEVELOPER & LIFELONG LEARNER": "개발자이자 평생 학습자",
   "DRIVEN BY CURIOSITY": "호기심에 이끌려",
   "DateFlow": "DateFlow",
+  "Dec 2, 2026": "2026년 12월 2일",
   "Details": "자세히 보기",
   "Details about {0}": "{0}에 대한 세부정보",
   "Developer & Creative Thinker": "개발자 및 창의적 사상가",
@@ -146,6 +148,7 @@
   "Footer navigation": "하단 메뉴",
   "Formal study, hands-on learning, and the milestones along the way.": "정식 학습, 실습 학습, 그리고 그 과정에서 거쳐야 할 이정표.",
   "Foundational Education": "기초교육",
+  "Foundations of Prompt Engineering": "프롬프트 엔지니어링의 기초",
   "From a hackathon podium to new ways of working with AI.": "해커톤 수상부터 AI 활용법을 배운 과정까지.",
   "From fundamentals to real projects": "기초부터 실제 프로젝트까지",
   "Frontend": "프런트엔드",
