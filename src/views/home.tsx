@@ -8,6 +8,7 @@ import { Certificates } from "@/components/site/certificates";
 import { Journey } from "@/components/site/journey";
 import { Notes } from "@/components/site/notes";
 import { Contact } from "@/components/site/contact";
+import { MicroInteractions } from "@/components/site/micro-interactions";
 
 export default function HomePage() {
   const { t } = useTranslation();
@@ -29,6 +30,7 @@ export default function HomePage() {
       <Certificates />
       <Journey />
       <Notes />
+      <MicroInteractions />
       <Contact />
     </>
   );
