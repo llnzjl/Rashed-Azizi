@@ -111,7 +111,7 @@ export function OriginMenu() {
   return <div className="origin-menu-wrap"><button ref={trigger} type="button" className="micro-menu-trigger" aria-haspopup="menu" aria-expanded={open} onClick={() => { if (trigger.current) setOriginX(trigger.current.getBoundingClientRect().width / 2); setOpen(!open); }}>Actions <span aria-hidden="true">⌄</span></button>
     <AnimatePresence>{open && <motion.div ref={menu} role="group" aria-label="Actions" className="micro-menu" style={{ transformOrigin: `${originX}px 0px` }} initial={{ scale: reduced ? 1 : 0.7, opacity: reduced ? 1 : 0, y: reduced ? 0 : -5 }} animate={{ scale: 1, opacity: 1, y: 0 }} exit={{ scale: reduced ? 1 : 0.8, opacity: 0 }} transition={reduced ? { duration: 0 } : { type: "spring", stiffness: 430, damping: 30 }}>
       <button onClick={() => setOpen(false)}>View details</button><button onClick={() => setOpen(false)}>Copy link</button>
-    </motion.div>}</AnimatePresence>}
+    </motion.div>}</AnimatePresence>
   </div>;
 }
 
